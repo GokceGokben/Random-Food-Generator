@@ -2,6 +2,9 @@
 
 A dynamic, PWA-enabled web application that helps users decide what to eat! It fetches random recipes or searches by available ingredients, features a built-in recipe book for saving favorites, and supports real-time translation between English and Turkish.
 
+## Live Demo
+https://random-food-generator-jade.vercel.app/
+
 ## Features
 
 - **Random Recipe:** Can't decide what to eat? Click the button to get a surprise meal with full ingredients, measurements, and step-by-step instructions.
